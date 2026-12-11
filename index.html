@@ -1,210 +1,262 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Arcadian Builders LLC</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Arcadian Builders LLC | Oregon Custom Homes &amp; Remodeling</title>
+    <meta name="description" content="Explore custom homes, remodels, additions and outdoor living services from Arcadian Builders LLC, an Oregon residential contractor. Oregon CCB #258588.">
+    <meta name="theme-color" content="#182e25">
+    <meta property="og:title" content="Arcadian Builders LLC | Oregon Custom Homes &amp; Remodeling">
+    <meta property="og:description" content="Browse Arcadian’s project photos and get in touch about a custom home, remodel, addition or outdoor space.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.arcadianbuildersllc.com/">
+    <meta property="og:image" content="https://www.arcadianbuildersllc.com/assets/projects/deck-2.webp">
+    <meta property="og:image:alt" content="Covered wood deck with stairs leading to the backyard">
+    <link rel="canonical" href="https://www.arcadianbuildersllc.com/">
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Arcadian Builders LLC",
+            "url": "https://www.arcadianbuildersllc.com/",
+            "telephone": "+15038900402",
+            "email": "kaceybroetje@gmail.com"
+        }
+    </script>
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <symbol id="mark" viewBox="0 0 68 54">
+            <path d="M2 51 32 3l30 48H50L32 21 14 51H2Z" fill="none" stroke="currentColor" stroke-width="2.8"/>
+            <path d="M23 51 46 15l21 36h-6L46 25 30 51Z" fill="currentColor"/>
+        </symbol>
+        <symbol id="arrow" viewBox="0 0 24 24">
+            <path d="M3 12h18m-7.5-7.5L21 12l-7.5 7.5"/>
+        </symbol>
+        <symbol id="phone" viewBox="0 0 24 24">
+            <path d="M5.8 2.8c.8-.2 1.6.1 1.9.9L9.4 8c.2.6.1 1.3-.4 1.7l-1.6 1.4c1.4 2.6 3 4.2 5.6 5.6l1.4-1.6c.4-.5 1.1-.6 1.7-.4l4.2 1.7c.8.3 1.1 1.1 1 1.9l-.5 2c-.2.8-1 1.2-1.8 1.2C10.4 21.5 2.5 13.6 2.5 5c0-.8.5-1.6 1.3-1.8Z"/>
+        </symbol>
+        <symbol id="mail" viewBox="0 0 24 24">
+            <rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/>
+        </symbol>
+        <symbol id="license" viewBox="0 0 24 24">
+            <path d="M12 2c2.6 2.1 5.4 3 8 3.5v6.2c0 4.3-3.1 7.7-8 10.3-4.9-2.6-8-6-8-10.3V5.5C6.6 5 9.4 4.1 12 2Z"/>
+            <path d="m8.6 11.6 2.3 2.3 4.7-4.8"/>
+        </symbol>
+        <symbol id="close" viewBox="0 0 24 24">
+            <path d="M5 5l14 14M19 5 5 19"/>
+        </symbol>
+    </svg>
+
+    <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
-        <div class="container header-inner">
-            <div class="brand">
-                <h1>Arcadian Builders LLC</h1>
-                <p>Craftsmanship with care, from concept to completion</p>
-            </div>
-            <nav class="site-nav">
+        <div class="wrap header-inner">
+            <a class="brand" href="#home" aria-label="Arcadian Builders LLC home">
+                <svg aria-hidden="true"><use href="#mark"/></svg>
+                <span>Arcadian <span>Builders LLC</span></span>
+            </a>
+            <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation" hidden>
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="navigation" aria-label="Main">
+                <a href="#home" aria-current="location">Home</a>
                 <a href="#services">Services</a>
-                <a href="#gallery">Gallery</a>
-                <a href="#approach">Approach</a>
+                <a href="#gallery">Our Work</a>
+                <a href="#approach">Our Process</a>
                 <a href="#contact">Contact</a>
             </nav>
+            <a class="call" href="tel:+15038900402" aria-label="Call (503) 890-0402">
+                <svg class="icon" aria-hidden="true"><use href="#phone"/></svg>
+                <span>(503) 890-0402</span>
+            </a>
         </div>
     </header>
 
-    <main>
-        <section class="hero">
-            <div class="container hero-content">
-                <div class="hero-text">
-                    <h2>Building spaces that feel like home.</h2>
-                    <p>
-                        From renovations to ground-up construction, Arcadian Builders LLC delivers
-                        reliable craftsmanship and attentive service across every phase of your project.
-                    </p>
-                    <a class="button" href="#contact">Start a project</a>
-                </div>
+    <main id="main">
+        <section id="home" class="hero" aria-labelledby="headline">
+            <div class="scenes" aria-hidden="true">
+                <img src="assets/oregon-home.webp" class="active" fetchpriority="high" alt="">
+                <img data-src="assets/oregon-kitchen.webp" alt="">
+                <img data-src="assets/oregon-deck.webp" alt="">
             </div>
-        </section>
-
-        <section id="services" class="section">
-            <div class="container">
-                <h2>What we do</h2>
-                <div class="service-grid">
-                    <article class="card">
-                        <h3>Custom Homes</h3>
-                        <p>
-                            Tailored designs and high-quality materials combine to create unique residences
-                            that reflect the way you live.
-                        </p>
-                    </article>
-                    <article class="card">
-                        <h3>Remodels &amp; Additions</h3>
-                        <p>
-                            Kitchens, baths, and whole-home refreshes executed with precision to modernize
-                            your space while honoring its character.
-                        </p>
-                    </article>
-                    <article class="card">
-                        <h3>Outdoor Living</h3>
-                        <p>
-                            Decks, porches, and exterior upgrades extend your living area and elevate
-                            curb appeal in every season.
-                        </p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="gallery" class="section gallery-section">
-            <div class="container">
-                <h2>Project gallery</h2>
-                <p>Browse recent work in our rotating slideshow.</p>
-                <div class="slideshow" aria-live="polite">
-                    <div class="slides">
-                        <figure class="slide active">
-                            <img src="media/20201203_110418.jpg" alt="Project photo 1" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20201211_193616.jpg" alt="Project photo 2" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20201224_165304.jpg" alt="Project photo 3" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20210413_120120.jpg" alt="Project photo 4" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20210513_162511.jpg" alt="Project photo 5" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20210602_090906.jpg" alt="Project photo 6" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20210812_153900.jpg" alt="Project photo 7" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20220120_170645.jpg" alt="Project photo 8" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20220123_134739.jpg" alt="Project photo 9" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20220129_120522.jpg" alt="Project photo 10" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20220219_174721.jpg" alt="Project photo 11" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20220221_123651.jpg" alt="Project photo 12" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20220221_181100.jpg" alt="Project photo 13" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20220307_163948.jpg" alt="Project photo 14" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20230329_162809.jpg" alt="Project photo 15" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20230329_171529.jpg" alt="Project photo 16" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20230329_175432.jpg" alt="Project photo 17" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20230331_152256.jpg" alt="Project photo 18" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20230331_182239.jpg" alt="Project photo 19" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20230331_182252.jpg" alt="Project photo 20" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20230401_142247.jpg" alt="Project photo 21" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20230910_141436.jpg" alt="Project photo 22" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20230911_144039.jpg" alt="Project photo 23" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20230912_174542.jpg" alt="Project photo 24" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20240402_151803.jpg" alt="Project photo 25" />
-                        </figure>
-                        <figure class="slide">
-                            <img src="media/20240412_152636.jpg" alt="Project photo 26" />
-                        </figure>
+            <div class="wrap hero-inner">
+                <div class="intro">
+                    <p class="eyebrow">Oregon Residential Builder</p>
+                    <h1 id="headline">Built with care.<br><em>Made for living.</em></h1>
+                    <p class="lead">Custom homes, thoughtful remodels, and outdoor spaces that bring people together.</p>
+                    <div class="actions">
+                        <a class="button" href="#contact">Start a Project <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+                        <a class="button outline" href="#gallery">View Our Work</a>
                     </div>
-                    <div class="slideshow-controls">
-                        <button class="control-button" id="prev-slide" aria-label="Previous slide">&#10094;</button>
-                        <button class="control-button" id="next-slide" aria-label="Next slide">&#10095;</button>
+                </div>
+                <div class="hero-base">
+                    <p class="license"><svg class="icon" aria-hidden="true"><use href="#license"/></svg> Oregon CCB #258588</p>
+                    <div class="scene-controls" role="group" aria-label="Service illustrations" hidden>
+                        <span class="visually-hidden" aria-live="polite" id="scene-label">Custom home illustration, 1 of 3</span>
+                        <span class="counter" aria-hidden="true">
+                            <span class="concept">Design concept</span>
+                            <span id="scene-number">01</span><span class="track"></span><span class="scene-total">03</span>
+                        </span>
+                        <button class="round prev" aria-label="Previous illustration"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+                        <button class="round next" aria-label="Next illustration"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
                     </div>
-                    <div class="slideshow-dots" role="tablist" aria-label="Gallery slides"></div>
                 </div>
             </div>
         </section>
 
-        <section id="approach" class="section">
-            <div class="container">
-                <h2>Our approach</h2>
-                <div class="approach-grid">
-                    <article class="card">
-                        <h3>Collaborative planning</h3>
-                        <p>Clear communication and transparent budgets keep every project on track.</p>
-                    </article>
-                    <article class="card">
-                        <h3>Quality craftsmanship</h3>
-                        <p>Experienced professionals ensure each detail is built to last.</p>
-                    </article>
-                    <article class="card">
-                        <h3>Dedicated follow-through</h3>
-                        <p>We stay connected after completion to make sure you love the result.</p>
-                    </article>
+        <section class="services" id="services" aria-label="Our services">
+            <div class="wrap service-list">
+                <article>
+                    <svg class="drawing" viewBox="0 0 88 64" aria-hidden="true">
+                        <path d="M3 57h82M16 57V33L39 12l23 21v24M10 34 39 7l29 27M50 17V9h7v15M62 37h12v20M61 28h10l8 9h-6"/>
+                        <path d="M33 57V37h12v20M22 40h6v9h-6zM50 40h6v9h-6zM35 24h8v7h-8zM39 24v7m-4-3.5h8M30 57v-3h18v3M5 57v-8l-3 1 5-8-3 1 4-9 4 9-3-1 4 8-5-1v8"/>
+                    </svg>
+                    <h2>Custom Homes</h2>
+                    <p>From the first layout to the final trim, we build new homes that fit your lot, your budget, and your daily routines.</p>
+                </article>
+                <article>
+                    <svg class="drawing" viewBox="0 0 88 64" aria-hidden="true">
+                        <path d="M13 57h59L13 6ZM23 47h23L23 27ZM20 57v-5m6 5v-3m6 3v-3m6 3v-5m6 5v-3m6 3v-3m6 3v-5m6 5v-3"/>
+                        <path d="m38 27.5 22-22q2-2 4 0l6 6q2 2 0 4L48.8 37M56 9.5l10 10M53 12.5l10 10M41.5 30.5l15-15m-11.6 18 15-15"/>
+                    </svg>
+                    <h2>Remodels &amp; Additions</h2>
+                    <p>Update a kitchen or bath, open up a floor plan, or add a room that feels like it’s always been part of your home.</p>
+                </article>
+                <article>
+                    <svg class="drawing" viewBox="0 0 88 64" aria-hidden="true">
+                        <path d="M5 57h78M13 52h52v5H13zM19 52V20h5v32m30 0V20h5v32M10 15h58v5H10zM15 15v-5h6v5m7 0v-5h6v5m7 0v-5h6v5m7 0v-5h6v5M24 30l10-10m10 0 10 10M24 39h30M24 42h30M30 42v10m6-10v10m6-10v10m6-10v10"/>
+                        <path d="M74 57V43m0-25-7 14h4l-7 11h5l-6 8h21l-6-8h5l-7-11h4zM13 49H5l5-8H7l5-9 4 9h-2l2 3m-6 5v8"/>
+                    </svg>
+                    <h2>Outdoor Living</h2>
+                    <p>Make more of your yard with a custom deck, a covered porch, or a new finish for the outdoor spaces you already use.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="gallery" class="work section" aria-labelledby="work-title">
+            <div class="wrap">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Project Gallery</p>
+                        <h2 id="work-title">Our work</h2>
+                    </div>
+                    <button class="text-link expand" aria-expanded="false" aria-controls="more-projects" hidden>
+                        <span>View all 8 projects</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+                    </button>
+                </div>
+                <div class="project-grid">
+                    <a class="project" data-project="deck" href="assets/projects/deck-2.webp">
+                        <img src="assets/covers/deck.webp" loading="lazy" alt="Covered second-story deck with wood stairs down to the yard">
+                        <h3>Covered Back Deck</h3>
+                    </a>
+                    <a class="project" data-project="bench" href="assets/projects/bench-3.webp">
+                        <img src="assets/covers/bench.webp" loading="lazy" alt="Black built-in bench with storage drawers under a bay window">
+                        <h3>Bay Window Bench</h3>
+                    </a>
+                    <a class="project" data-project="windows" href="assets/projects/windows-4.webp">
+                        <img src="assets/covers/windows.webp" loading="lazy" alt="New vertical siding and windows with white trim">
+                        <h3>Siding &amp; Windows</h3>
+                    </a>
+                    <a class="project" data-project="porch" href="assets/projects/porch-3.webp">
+                        <img src="assets/covers/porch.webp" loading="lazy" alt="Fresh reddish-brown stain on a wood porch and railing">
+                        <h3>Porch Refinishing</h3>
+                    </a>
+                </div>
+                <div id="more-projects" class="project-grid">
+                    <a class="project" data-project="shed" href="assets/projects/shed-3.webp">
+                        <img src="assets/covers/shed.webp" loading="lazy" alt="Gray outbuilding with a gambrel roof and white trim">
+                        <h3>Barn-Style Shed</h3>
+                    </a>
+                    <a class="project" data-project="floor" href="assets/projects/floor-5.webp">
+                        <img src="assets/covers/floor.webp" loading="lazy" alt="New plank flooring extending across a bedroom">
+                        <h3>Plank Flooring</h3>
+                    </a>
+                    <a class="project" data-project="pond" href="assets/projects/pond-2.webp">
+                        <img src="assets/covers/pond.webp" loading="lazy" alt="Waterfall flowing into a garden pond surrounded by gravel">
+                        <h3>Garden Pond</h3>
+                    </a>
+                    <a class="project" data-project="garage" href="assets/projects/garage-2.webp">
+                        <img src="assets/covers/garage.webp" loading="lazy" alt="Yellow lap siding and white trim on a detached garage">
+                        <h3>Garage Exterior</h3>
+                    </a>
                 </div>
             </div>
         </section>
 
-        <section id="contact" class="section contact-section">
-            <div class="container contact-card">
+        <section id="approach" class="process section" aria-labelledby="process-title">
+            <div class="wrap split">
+                <img loading="lazy" src="assets/home-sketch.webp" width="1254" height="1254" alt="">
                 <div>
-                    <h2>Ready to get started?</h2>
-                    <p>
-                        Tell us about your project vision and we’ll schedule a consultation to explore the possibilities.
-                    </p>
+                    <p class="eyebrow">Our Process</p>
+                    <h2 id="process-title">How we work</h2>
+                    <details open>
+                        <summary><span>01</span> Planning together</summary>
+                        <p>Tell us what’s working in your home and what you’d like to change. We’ll talk through your ideas, budget, and timing to agree on a scope of work.</p>
+                    </details>
+                    <details>
+                        <summary><span>02</span> Building your space</summary>
+                        <p>We walk you through materials and finishes, keep you updated as construction moves along, and discuss changes with you before they affect the budget.</p>
+                    </details>
+                    <details>
+                        <summary><span>03</span> The final walkthrough</summary>
+                        <p>We walk through the finished space with you, take care of the last details, and stay available for questions once you’ve settled in.</p>
+                    </details>
                 </div>
-                <div class="contact-details">
-                    <p><strong>Email:</strong> <a href="mailto:kaceybroetje@gmail.com">kaceybroetje@gmail.com</a></p>
-                    <p><strong>Phone:</strong> <a href="tel:5038900402">(503) 890-0402</a></p>
-                    <p><strong>Oregon CCB #258588</strong></p>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section" aria-labelledby="contact-title">
+            <div class="wrap split">
+                <div>
+                    <p class="eyebrow">Contact Arcadian</p>
+                    <h2 id="contact-title">Let’s talk about<br><em>your project.</em></h2>
+                    <p>Call or email us to set up a consultation. Share your location, what you have in mind, and when you’d like to get started.</p>
+                    <p class="license"><svg class="icon" aria-hidden="true"><use href="#license"/></svg> Oregon CCB #258588</p>
                 </div>
+                <address>
+                    <a href="tel:+15038900402">
+                        <svg class="icon" aria-hidden="true"><use href="#phone"/></svg>
+                        (503) 890-0402
+                        <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg>
+                    </a>
+                    <a href="mailto:kaceybroetje@gmail.com">
+                        <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>
+                        kaceybroetje@gmail.com
+                        <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg>
+                    </a>
+                </address>
             </div>
         </section>
     </main>
 
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <p>&copy; <span id="current-year"></span> Arcadian Builders LLC. All rights reserved.</p>
+    <footer>
+        <div class="wrap footer-inner">
+            <a class="brand" href="#home" aria-label="Arcadian Builders LLC home">
+                <svg aria-hidden="true"><use href="#mark"/></svg>
+                <span>Arcadian <span>Builders LLC</span></span>
+            </a>
+            <p>© <span id="year">2026</span> Arcadian Builders LLC. All rights reserved.</p>
+            <a class="text-link" href="#home">Back to top <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <dialog class="viewer" aria-labelledby="album-title">
+        <div class="album-heading">
+            <h2 id="album-title"></h2>
+            <button class="round close" aria-label="Close gallery" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+        </div>
+        <figure>
+            <div class="photos"></div>
+            <figcaption aria-live="polite" aria-atomic="true"></figcaption>
+        </figure>
+        <div class="photo-controls">
+            <button class="round prev" aria-label="Previous photo"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <div class="thumbnails" role="group" aria-label="Project photos"></div>
+            <button class="round next" aria-label="Next photo"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+    </dialog>
 </body>
 </html>
